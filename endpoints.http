@@ -1,0 +1,23 @@
+### 1. CADASTRAR ALUNO (POST)
+POST http://127.0.0.1:5000/alunos
+Content-Type: application/json
+
+{
+    "nome": "Maria Silva",
+    "curso": "Análise e Desenvolvimento de Sistemas"
+}
+
+### 2. LISTAR ALUNOS (GET)
+GET http://127.0.0.1:5000/alunos
+
+### 3. ATUALIZAR ALUNO (PUT)
+PUT http://127.0.0.1:5000/alunos/1
+Content-Type: application/json
+
+{
+    "nome": "Maria Silva da Costa",
+    "curso": "Engenharia de Software"
+}
+
+### 4. DELETAR ALUNO (DELETE)
+DELETE http://127.0.0.1:5000/alunos/1
